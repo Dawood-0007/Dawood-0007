@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Dawood Khatri</h1>
+<h1 align="center">Hello, I'm Dawood Khatri</h1>
 
 I’m a Software Developer experienced in building full-stack, scalable, and production-ready applications. My expertise spans frontend, backend, databases, APIs, mobile development, Docker, Nginx, CI/CD, and DevOps. Explore my repositories to see projects covering everything from application development to containerization, deployment, and production infrastructure.
 
